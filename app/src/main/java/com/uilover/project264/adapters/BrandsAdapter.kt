@@ -1,5 +1,6 @@
 package com.uilover.project264.adapters
 
+import android.annotation.SuppressLint
 import android.content.res.ColorStateList
 import android.view.LayoutInflater
 import android.view.ViewGroup
@@ -36,7 +37,7 @@ class BrandsAdapter(private val items: MutableList<BrandModel>) :
         return Viewholder(binding)
     }
 
-    override fun onBindViewHolder(holder: BrandsAdapter.Viewholder, position: Int) {
+    override fun onBindViewHolder(holder: BrandsAdapter.Viewholder, @SuppressLint("RecyclerView") position: Int) {
         val item = items[position]
 
         Glide.with(holder.itemView.context)
