@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040866862886",
+    "project_id": "shoeslite-b587e",
+    "storage_bucket": "shoeslite-b587e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040866862886:android:6bb7d6a15bb11cb89283e7",
+        "android_client_info": {
+          "package_name": "com.example.ShoesLite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUEP_E1SKcfEEPbwubIHC7hHu9d76dVKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "476238653508",
+    "project_id": "project264-f7cb1",
+    "storage_bucket": "project264-f7cb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:476238653508:android:bd0de5c602c505374ef411",
+        "android_client_info": {
+          "package_name": "com.uilover.project264"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf6OKgVdRg0bfNESQl1yBtjaVeSOXlSkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
